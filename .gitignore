@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit: screenshots of live sessions, BTP/CF environment details, credentials
+screenshots/
+*.env
+*credentials*
+*service-key*.json
+default-env.json

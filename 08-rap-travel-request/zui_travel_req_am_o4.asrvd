@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_TRAVEL_REQ_AM'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_TRAVEL_REQ_AM'
+  }
+}
+define service ZUI_TRAVEL_REQ_AM_O4 provider contracts odata_v4_ui {
+  expose ZC_TRAVEL_REQ_AM;
+}
